@@ -1,0 +1,615 @@
+{
+  "meta": {
+    "title": "New York City neighborhood day trips",
+    "version": "2026-05-26",
+    "categories": {
+      "eat": "Food and drink",
+      "culture": "Museums and cultural landmarks",
+      "arts": "Arts and performance venues",
+      "architecture": "Notable architecture",
+      "outdoors": "Parks and waterfront"
+    },
+    "note": "Pin coordinates are approximate, placed within each venue's block or building. Curation is editorial, drawn from public listings (see METHODOLOGY.md)."
+  },
+  "neighborhoods": [
+    {
+      "id": "les",
+      "name": "Lower East Side",
+      "borough": "Manhattan",
+      "center": [40.7155, -73.9871],
+      "blurb": "Immigrant tenement history layered under galleries, music rooms and a deep bench of old-school food.",
+      "tags": ["eat", "culture", "arts"],
+      "highlights": [
+        {"name": "Tenement Museum", "cat": "culture", "blurb": "Restored 1860s tenement telling the stories of the families who lived in it.", "coord": [40.7188, -73.9901]},
+        {"name": "Russ & Daughters", "cat": "eat", "blurb": "Appetizing shop since 1914 — lox, whitefish and bagels.", "coord": [40.7224, -73.9882]},
+        {"name": "Katz's Delicatessen", "cat": "eat", "blurb": "The pastrami-on-rye landmark, open since 1888.", "coord": [40.7223, -73.9874]},
+        {"name": "New Museum", "cat": "arts", "blurb": "Stacked-box contemporary art museum on the Bowery.", "coord": [40.7224, -73.9930]},
+        {"name": "Eldridge Street Synagogue", "cat": "architecture", "blurb": "Lavish 1887 Moorish Revival sanctuary, a National Historic Landmark.", "coord": [40.7148, -73.9931]},
+        {"name": "Essex Market", "cat": "eat", "blurb": "Public food market with dozens of independent vendors.", "coord": [40.7187, -73.9883]}
+      ]
+    },
+    {
+      "id": "chinatown",
+      "name": "Chinatown",
+      "borough": "Manhattan",
+      "center": [40.7158, -73.9970],
+      "blurb": "One of the largest Chinese enclaves in the Western Hemisphere — dumplings, herbalists and crowded market streets.",
+      "tags": ["eat", "culture"],
+      "highlights": [
+        {"name": "Nom Wah Tea Parlor", "cat": "eat", "blurb": "Dim sum institution on tucked-away Doyers Street since 1920.", "coord": [40.7144, -73.9979]},
+        {"name": "Museum of Chinese in America", "cat": "culture", "blurb": "Maya Lin-designed museum on Chinese American history.", "coord": [40.7193, -73.9968]},
+        {"name": "Mahayana Buddhist Temple", "cat": "culture", "blurb": "Home to a 16-foot golden Buddha near the Manhattan Bridge.", "coord": [40.7155, -73.9967]},
+        {"name": "Doyers Street", "cat": "architecture", "blurb": "The crooked bend once called the Bloody Angle, now mural-lined.", "coord": [40.7141, -73.9981]},
+        {"name": "Columbus Park", "cat": "outdoors", "blurb": "Morning tai chi, mahjong and a slice of daily neighborhood life.", "coord": [40.7152, -73.9999]}
+      ]
+    },
+    {
+      "id": "east-village",
+      "name": "East Village",
+      "borough": "Manhattan",
+      "center": [40.7265, -73.9815],
+      "blurb": "Punk-era ghosts, community gardens and a dense grid of cheap eats and dive bars.",
+      "tags": ["eat", "arts", "outdoors"],
+      "highlights": [
+        {"name": "St. Marks Place", "cat": "culture", "blurb": "The countercultural spine of the neighborhood.", "coord": [40.7286, -73.9876]},
+        {"name": "Veselka", "cat": "eat", "blurb": "24-hour Ukrainian diner — pierogi and borscht since 1954.", "coord": [40.7290, -73.9866]},
+        {"name": "Public Theater", "cat": "arts", "blurb": "Landmark playhouse where A Chorus Line and Hamilton began.", "coord": [40.7287, -73.9914]},
+        {"name": "St. Marks Church-in-the-Bowery", "cat": "architecture", "blurb": "1799 fieldstone church, the city's second-oldest.", "coord": [40.7290, -73.9869]},
+        {"name": "Tompkins Square Park", "cat": "outdoors", "blurb": "Leafy 10-acre square with a storied protest history.", "coord": [40.7265, -73.9815]},
+        {"name": "6th & B Garden", "cat": "outdoors", "blurb": "One of the largest of the East Village community gardens.", "coord": [40.7242, -73.9815]}
+      ]
+    },
+    {
+      "id": "west-village",
+      "name": "West Village",
+      "borough": "Manhattan",
+      "center": [40.7336, -74.0027],
+      "blurb": "Crooked low-rise streets, jazz clubs and Gilded Age townhouses west of the grid.",
+      "tags": ["eat", "arts", "architecture"],
+      "highlights": [
+        {"name": "Village Vanguard", "cat": "arts", "blurb": "Basement jazz room running since 1935.", "coord": [40.7359, -74.0017]},
+        {"name": "Stonewall National Monument", "cat": "culture", "blurb": "Birthplace of the modern LGBTQ rights movement.", "coord": [40.7339, -74.0023]},
+        {"name": "Washington Square Arch", "cat": "architecture", "blurb": "Stanford White's marble arch over the park's NYU heart.", "coord": [40.7308, -73.9973]},
+        {"name": "Grove Court", "cat": "architecture", "blurb": "Hidden 1850s mews of brick townhouses off Grove Street.", "coord": [40.7327, -74.0058]},
+        {"name": "Murray's Cheese", "cat": "eat", "blurb": "Cheesemonger on Bleecker Street since 1940.", "coord": [40.7316, -74.0030]},
+        {"name": "Hudson River Park (Pier 45)", "cat": "outdoors", "blurb": "Lawn and river views at the foot of Christopher Street.", "coord": [40.7335, -74.0114]}
+      ]
+    },
+    {
+      "id": "chelsea",
+      "name": "Chelsea",
+      "borough": "Manhattan",
+      "center": [40.7465, -74.0014],
+      "blurb": "The contemporary gallery district, an elevated park and a market hall in an old cookie factory.",
+      "tags": ["arts", "eat", "architecture"],
+      "highlights": [
+        {"name": "The High Line", "cat": "outdoors", "blurb": "Planted promenade on a former elevated freight rail.", "coord": [40.7479, -74.0048]},
+        {"name": "Chelsea gallery district", "cat": "arts", "blurb": "Hundreds of galleries clustered in the West 20s.", "coord": [40.7490, -74.0050]},
+        {"name": "Chelsea Market", "cat": "eat", "blurb": "Food hall inside the former Nabisco bakery.", "coord": [40.7424, -74.0061]},
+        {"name": "The Shed / Vessel", "cat": "architecture", "blurb": "Telescoping arts center and the climbable copper Vessel at Hudson Yards.", "coord": [40.7538, -74.0021]},
+        {"name": "Rubin Museum (programs)", "cat": "culture", "blurb": "Himalayan art collection now touring the city after its gallery closure.", "coord": [40.7401, -73.9979]}
+      ]
+    },
+    {
+      "id": "lower-manhattan",
+      "name": "Financial District",
+      "borough": "Manhattan",
+      "center": [40.7075, -74.0100],
+      "blurb": "The city's oldest streets, where Dutch lanes meet skyscrapers and the harbor.",
+      "tags": ["culture", "architecture"],
+      "highlights": [
+        {"name": "9/11 Memorial & Museum", "cat": "culture", "blurb": "Reflecting pools and museum on the World Trade Center site.", "coord": [40.7115, -74.0134]},
+        {"name": "Trinity Church", "cat": "architecture", "blurb": "1846 Gothic Revival church at the head of Wall Street.", "coord": [40.7081, -74.0123]},
+        {"name": "Stone Street", "cat": "eat", "blurb": "Cobbled pedestrian lane lined with pubs and tables.", "coord": [40.7042, -74.0110]},
+        {"name": "Federal Hall", "cat": "culture", "blurb": "Where Washington was inaugurated, now a Greek Revival memorial.", "coord": [40.7074, -74.0102]},
+        {"name": "The Battery", "cat": "outdoors", "blurb": "Harbor-front park with views to the Statue of Liberty.", "coord": [40.7033, -74.0170]},
+        {"name": "Oculus", "cat": "architecture", "blurb": "Calatrava's winged white transit hub.", "coord": [40.7117, -74.0110]}
+      ]
+    },
+    {
+      "id": "uws",
+      "name": "Upper West Side",
+      "borough": "Manhattan",
+      "center": [40.7870, -73.9754],
+      "blurb": "Pre-war apartment houses between two great parks, anchored by Lincoln Center and the natural history museum.",
+      "tags": ["culture", "arts", "outdoors"],
+      "highlights": [
+        {"name": "American Museum of Natural History", "cat": "culture", "blurb": "Dinosaurs, the blue whale and the Gilder science center.", "coord": [40.7813, -73.9740]},
+        {"name": "Lincoln Center", "cat": "arts", "blurb": "Campus of the opera, ballet and philharmonic.", "coord": [40.7725, -73.9835]},
+        {"name": "Zabar's", "cat": "eat", "blurb": "Beloved appetizing and housewares emporium since 1934.", "coord": [40.7889, -73.9787]},
+        {"name": "The Dakota", "cat": "architecture", "blurb": "1884 gabled apartment landmark facing Central Park.", "coord": [40.7765, -73.9763]},
+        {"name": "Riverside Park", "cat": "outdoors", "blurb": "Olmsted-designed ribbon of green along the Hudson.", "coord": [40.7969, -73.9722]}
+      ]
+    },
+    {
+      "id": "ues",
+      "name": "Upper East Side",
+      "borough": "Manhattan",
+      "center": [40.7736, -73.9566],
+      "blurb": "Museum Mile, Gilded Age mansions and the grand approach to Central Park.",
+      "tags": ["culture", "architecture"],
+      "highlights": [
+        {"name": "Metropolitan Museum of Art", "cat": "culture", "blurb": "The encyclopedic Met on Fifth Avenue.", "coord": [40.7794, -73.9632]},
+        {"name": "Guggenheim Museum", "cat": "architecture", "blurb": "Frank Lloyd Wright's spiraling white rotunda.", "coord": [40.7830, -73.9590]},
+        {"name": "Neue Galerie", "cat": "arts", "blurb": "Austrian and German art, home to Klimt's gold Adele.", "coord": [40.7813, -73.9603]},
+        {"name": "Central Park Conservatory Garden", "cat": "outdoors", "blurb": "The park's only formal garden, at 105th Street.", "coord": [40.7937, -73.9520]},
+        {"name": "Lexington Candy Shop", "cat": "eat", "blurb": "Working luncheonette and soda fountain since 1925.", "coord": [40.7757, -73.9580]}
+      ]
+    },
+    {
+      "id": "harlem",
+      "name": "Harlem",
+      "borough": "Manhattan",
+      "center": [40.8116, -73.9465],
+      "blurb": "Capital of Black American culture — the Apollo, soul food, jazz churches and brownstone rows.",
+      "tags": ["culture", "arts", "eat"],
+      "highlights": [
+        {"name": "Apollo Theater", "cat": "arts", "blurb": "Amateur Night stage that launched generations of stars.", "coord": [40.8099, -73.9501]},
+        {"name": "Studio Museum in Harlem", "cat": "arts", "blurb": "Leading museum of art by artists of African descent.", "coord": [40.8090, -73.9479]},
+        {"name": "Sylvia's", "cat": "eat", "blurb": "Soul food institution on Lenox Avenue since 1962.", "coord": [40.8081, -73.9446]},
+        {"name": "Schomburg Center", "cat": "culture", "blurb": "Research library of the global Black experience.", "coord": [40.8146, -73.9410]},
+        {"name": "Abyssinian Baptist Church", "cat": "architecture", "blurb": "Historic congregation famed for its Sunday gospel.", "coord": [40.8147, -73.9419]},
+        {"name": "Marcus Garvey Park", "cat": "outdoors", "blurb": "Rocky hilltop park with a cast-iron fire watchtower.", "coord": [40.8044, -73.9442]}
+      ]
+    },
+    {
+      "id": "washington-heights",
+      "name": "Washington Heights",
+      "borough": "Manhattan",
+      "center": [40.8417, -73.9393],
+      "blurb": "Dominican northern Manhattan, home to medieval cloisters and the island's highest ground.",
+      "tags": ["culture", "outdoors", "eat"],
+      "highlights": [
+        {"name": "The Met Cloisters", "cat": "culture", "blurb": "Medieval art and gardens in a reassembled monastery.", "coord": [40.8649, -73.9319]},
+        {"name": "Morris-Jumel Mansion", "cat": "architecture", "blurb": "Manhattan's oldest house, a 1765 Palladian villa.", "coord": [40.8347, -73.9382]},
+        {"name": "United Palace", "cat": "arts", "blurb": "Lavish 1930 movie palace now a performance hall.", "coord": [40.8480, -73.9377]},
+        {"name": "Malecon Restaurant", "cat": "eat", "blurb": "Famed Dominican rotisserie chicken on Broadway.", "coord": [40.8485, -73.9362]},
+        {"name": "Fort Tryon Park", "cat": "outdoors", "blurb": "Cliffside park with the Heather Garden and Hudson views.", "coord": [40.8593, -73.9325]}
+      ]
+    },
+    {
+      "id": "inwood",
+      "name": "Inwood",
+      "borough": "Manhattan",
+      "center": [40.8677, -73.9212],
+      "blurb": "Manhattan's quiet northern tip, with the island's last natural forest and salt marsh.",
+      "tags": ["outdoors", "culture"],
+      "highlights": [
+        {"name": "Inwood Hill Park", "cat": "outdoors", "blurb": "Old-growth forest and the last salt marsh on Manhattan.", "coord": [40.8717, -73.9255]},
+        {"name": "Dyckman Farmhouse", "cat": "culture", "blurb": "Manhattan's only surviving Dutch Colonial farmhouse.", "coord": [40.8674, -73.9244]},
+        {"name": "Indian Road Cafe", "cat": "eat", "blurb": "Neighborhood cafe at the edge of the park.", "coord": [40.8723, -73.9217]},
+        {"name": "Cloisters view at Spuyten Duyvil", "cat": "architecture", "blurb": "Where the Harlem River meets the Hudson.", "coord": [40.8745, -73.9270]}
+      ]
+    },
+    {
+      "id": "williamsburg",
+      "name": "Williamsburg",
+      "borough": "Brooklyn",
+      "center": [40.7142, -73.9571],
+      "blurb": "Waterfront warehouses turned into music venues, breweries and some of the city's best skyline views.",
+      "tags": ["arts", "eat", "outdoors"],
+      "highlights": [
+        {"name": "Brooklyn Brewery", "cat": "eat", "blurb": "Pioneering craft brewery with weekend tours.", "coord": [40.7217, -73.9573]},
+        {"name": "Music Hall of Williamsburg", "cat": "arts", "blurb": "Mid-size indie rock room on North 6th.", "coord": [40.7205, -73.9577]},
+        {"name": "Domino Park", "cat": "outdoors", "blurb": "Waterfront park along the old Domino Sugar refinery.", "coord": [40.7144, -73.9680]},
+        {"name": "Peter Luger Steak House", "cat": "eat", "blurb": "Cash-only porterhouse temple since 1887.", "coord": [40.7098, -73.9624]},
+        {"name": "Wythe Hotel rooftop", "cat": "architecture", "blurb": "Converted cooperage with a famous Manhattan-facing rooftop.", "coord": [40.7220, -73.9582]},
+        {"name": "Smorgasburg (Marsha P. Johnson Park)", "cat": "eat", "blurb": "Open-air food market on weekends.", "coord": [40.7227, -73.9614]}
+      ]
+    },
+    {
+      "id": "greenpoint",
+      "name": "Greenpoint",
+      "borough": "Brooklyn",
+      "center": [40.7304, -73.9510],
+      "blurb": "Brooklyn's Polish heart, with a working waterfront and a state park on a former oil-spill site.",
+      "tags": ["eat", "outdoors"],
+      "highlights": [
+        {"name": "Peter Pan Donut & Pastry", "cat": "eat", "blurb": "Beloved old-school donut counter on Manhattan Avenue.", "coord": [40.7268, -73.9510]},
+        {"name": "WNYC Transmitter Park", "cat": "outdoors", "blurb": "Pier and lawn with open East River views.", "coord": [40.7298, -73.9595]},
+        {"name": "St. Anthony of Padua Church", "cat": "architecture", "blurb": "Towering 1870s Gothic landmark over Manhattan Avenue.", "coord": [40.7253, -73.9519]},
+        {"name": "Brooklyn Barge", "cat": "eat", "blurb": "Floating bar and dock on the East River.", "coord": [40.7332, -73.9588]},
+        {"name": "Newtown Creek Nature Walk", "cat": "outdoors", "blurb": "Industrial-edge waterfront path beside the wastewater digester eggs.", "coord": [40.7370, -73.9510]}
+      ]
+    },
+    {
+      "id": "bushwick",
+      "name": "Bushwick",
+      "borough": "Brooklyn",
+      "center": [40.6944, -73.9213],
+      "blurb": "Warehouse murals, Latin American kitchens and one of the densest art and nightlife scenes in the city.",
+      "tags": ["arts", "eat"],
+      "highlights": [
+        {"name": "Bushwick Collective", "cat": "arts", "blurb": "Open-air gallery of large-scale street murals.", "coord": [40.7059, -73.9233]},
+        {"name": "Roberta's", "cat": "eat", "blurb": "Wood-fired pizza that helped put the neighborhood on the map.", "coord": [40.7050, -73.9335]},
+        {"name": "House of Yes", "cat": "arts", "blurb": "Circus-inflected nightclub and performance space.", "coord": [40.7068, -73.9234]},
+        {"name": "Maria Hernandez Park", "cat": "outdoors", "blurb": "The neighborhood's central green.", "coord": [40.7032, -73.9243]},
+        {"name": "Catland / Knockdown Center events", "cat": "arts", "blurb": "Sprawling former factory hosting art and music in nearby Maspeth.", "coord": [40.7166, -73.9223]}
+      ]
+    },
+    {
+      "id": "dumbo-heights",
+      "name": "DUMBO & Brooklyn Heights",
+      "borough": "Brooklyn",
+      "center": [40.7033, -73.9903],
+      "blurb": "Cobblestoned warehouse blocks and a promenade with the most photographed skyline view in the city.",
+      "tags": ["architecture", "outdoors", "culture"],
+      "highlights": [
+        {"name": "Brooklyn Bridge Park", "cat": "outdoors", "blurb": "Piers, beaches and a 1922 carousel under the bridges.", "coord": [40.7003, -73.9967]},
+        {"name": "Brooklyn Heights Promenade", "cat": "outdoors", "blurb": "Cantilevered esplanade over the BQE facing Manhattan.", "coord": [40.6979, -73.9967]},
+        {"name": "Manhattan Bridge archway view", "cat": "architecture", "blurb": "The Washington Street shot framing the Empire State Building.", "coord": [40.7037, -73.9897]},
+        {"name": "St. Ann's Warehouse", "cat": "arts", "blurb": "Adventurous theater in a restored tobacco warehouse.", "coord": [40.7027, -73.9947]},
+        {"name": "Time Out Market", "cat": "eat", "blurb": "Rooftop-view food hall of Brooklyn vendors.", "coord": [40.7008, -73.9923]}
+      ]
+    },
+    {
+      "id": "park-slope",
+      "name": "Park Slope & Prospect Heights",
+      "borough": "Brooklyn",
+      "center": [40.6739, -73.9712],
+      "blurb": "Brownstone Brooklyn at its leafiest, wrapped around Prospect Park and the borough's great museum.",
+      "tags": ["culture", "outdoors", "architecture"],
+      "highlights": [
+        {"name": "Brooklyn Museum", "cat": "culture", "blurb": "Encyclopedic museum with a celebrated feminist art center.", "coord": [40.6712, -73.9636]},
+        {"name": "Prospect Park", "cat": "outdoors", "blurb": "Olmsted and Vaux's Brooklyn masterpiece, with the Long Meadow.", "coord": [40.6602, -73.9690]},
+        {"name": "Brooklyn Botanic Garden", "cat": "outdoors", "blurb": "52 acres famed for its spring cherry blossoms.", "coord": [40.6677, -73.9626]},
+        {"name": "Grand Army Plaza Arch", "cat": "architecture", "blurb": "Soldiers' and Sailors' Memorial Arch crowning the park entrance.", "coord": [40.6727, -73.9700]},
+        {"name": "Tom's Restaurant", "cat": "eat", "blurb": "Cheerful 1936 diner on Washington Avenue.", "coord": [40.6747, -73.9633]}
+      ]
+    },
+    {
+      "id": "crown-heights",
+      "name": "Crown Heights",
+      "borough": "Brooklyn",
+      "center": [40.6694, -73.9442],
+      "blurb": "Caribbean Brooklyn and Hasidic Brooklyn side by side, with a museum of the everyday city.",
+      "tags": ["eat", "culture"],
+      "highlights": [
+        {"name": "Brooklyn Children's Museum", "cat": "culture", "blurb": "The world's first museum designed for children, founded 1899.", "coord": [40.6743, -73.9442]},
+        {"name": "Glady's", "cat": "eat", "blurb": "Caribbean kitchen and rum bar on Franklin Avenue.", "coord": [40.6776, -73.9572]},
+        {"name": "Brooklyn Museum (eastern edge)", "cat": "arts", "blurb": "Anchoring the western end of the neighborhood.", "coord": [40.6712, -73.9636]},
+        {"name": "Jewish Children's Museum", "cat": "culture", "blurb": "Interactive museum on Eastern Parkway.", "coord": [40.6690, -73.9430]},
+        {"name": "Eastern Parkway", "cat": "architecture", "blurb": "The world's first parkway, route of the West Indian Day Parade.", "coord": [40.6694, -73.9500]}
+      ]
+    },
+    {
+      "id": "bed-stuy",
+      "name": "Bedford-Stuyvesant",
+      "borough": "Brooklyn",
+      "center": [40.6872, -73.9418],
+      "blurb": "The largest concentration of Victorian brownstones in the city and a deep well of Black cultural history.",
+      "tags": ["architecture", "culture", "eat"],
+      "highlights": [
+        {"name": "Stuyvesant Heights Historic District", "cat": "architecture", "blurb": "Block after block of intact 1890s brownstones.", "coord": [40.6830, -73.9330]},
+        {"name": "Weeksville Heritage Center", "cat": "culture", "blurb": "Preserved homes of one of the first free Black communities.", "coord": [40.6736, -73.9249]},
+        {"name": "Peaches", "cat": "eat", "blurb": "Southern comfort food on Lewis Avenue.", "coord": [40.6839, -73.9330]},
+        {"name": "Akwaaba Mansion", "cat": "architecture", "blurb": "Italianate villa turned Black-owned bed and breakfast.", "coord": [40.6868, -73.9419]},
+        {"name": "Saraghina", "cat": "eat", "blurb": "Neapolitan pizza in a rustic corner room.", "coord": [40.6797, -73.9342]}
+      ]
+    },
+    {
+      "id": "red-hook",
+      "name": "Red Hook",
+      "borough": "Brooklyn",
+      "center": [40.6751, -74.0095],
+      "blurb": "A cobblestoned waterfront cul-de-sac of warehouses, a key-lime-pie shop and Lady Liberty straight ahead.",
+      "tags": ["eat", "outdoors"],
+      "highlights": [
+        {"name": "Louis Valentino Jr. Pier", "cat": "outdoors", "blurb": "Front-row view of the Statue of Liberty.", "coord": [40.6770, -74.0163]},
+        {"name": "Steve's Authentic Key Lime Pies", "cat": "eat", "blurb": "Waterside shack making the city's signature pie.", "coord": [40.6757, -74.0163]},
+        {"name": "Red Hook Lobster Pound", "cat": "eat", "blurb": "Maine-style lobster rolls on Van Brunt Street.", "coord": [40.6770, -74.0117]},
+        {"name": "Pioneer Works", "cat": "arts", "blurb": "Cavernous arts and science center in a former ironworks.", "coord": [40.6759, -74.0119]},
+        {"name": "Red Hook ballfields food vendors", "cat": "eat", "blurb": "Legendary Latin American street food in summer.", "coord": [40.6735, -74.0090]}
+      ]
+    },
+    {
+      "id": "bay-ridge",
+      "name": "Bay Ridge",
+      "borough": "Brooklyn",
+      "center": [40.6264, -74.0299],
+      "blurb": "A waterfront residential neighborhood with a Middle Eastern food corridor and the great Verrazzano span overhead.",
+      "tags": ["eat", "outdoors", "architecture"],
+      "highlights": [
+        {"name": "Shore Road Promenade", "cat": "outdoors", "blurb": "Greenway with views of the Verrazzano-Narrows Bridge.", "coord": [40.6240, -74.0356]},
+        {"name": "Verrazzano-Narrows Bridge view", "cat": "architecture", "blurb": "Once the longest suspension bridge in the world.", "coord": [40.6066, -74.0447]},
+        {"name": "Tanoreen", "cat": "eat", "blurb": "Acclaimed Palestinian and Mediterranean kitchen.", "coord": [40.6346, -74.0234]},
+        {"name": "Owl's Head Park", "cat": "outdoors", "blurb": "Hilltop park overlooking the harbor.", "coord": [40.6385, -74.0331]},
+        {"name": "Hinsch's-style 69th Street Pier", "cat": "outdoors", "blurb": "Fishing pier looking out at the Narrows.", "coord": [40.6328, -74.0356]}
+      ]
+    },
+    {
+      "id": "sunset-park",
+      "name": "Sunset Park",
+      "borough": "Brooklyn",
+      "center": [40.6453, -74.0123],
+      "blurb": "Brooklyn's Chinatown and a Mexican main street, plus a hilltop park with a knockout skyline view.",
+      "tags": ["eat", "outdoors", "culture"],
+      "highlights": [
+        {"name": "Sunset Park (the park)", "cat": "outdoors", "blurb": "Hilltop green with sweeping views of the harbor and skyline.", "coord": [40.6463, -74.0050]},
+        {"name": "Eighth Avenue (Brooklyn Chinatown)", "cat": "eat", "blurb": "Dense Chinese food and grocery corridor.", "coord": [40.6406, -74.0049]},
+        {"name": "Industry City", "cat": "eat", "blurb": "Waterfront warehouse complex of food and makers.", "coord": [40.6555, -74.0103]},
+        {"name": "Green-Wood Cemetery", "cat": "outdoors", "blurb": "478-acre garden cemetery and arboretum with monk parrots.", "coord": [40.6579, -73.9941]},
+        {"name": "Tacos El Bronco", "cat": "eat", "blurb": "Longstanding taco truck and restaurant on Fifth Avenue.", "coord": [40.6470, -74.0098]}
+      ]
+    },
+    {
+      "id": "coney-island",
+      "name": "Coney Island & Brighton Beach",
+      "borough": "Brooklyn",
+      "center": [40.5749, -73.9709],
+      "blurb": "The original people's playground — boardwalk, Cyclone and a Russian-speaking seaside strip next door.",
+      "tags": ["outdoors", "eat", "culture"],
+      "highlights": [
+        {"name": "Riegelmann Boardwalk", "cat": "outdoors", "blurb": "2.5-mile wooden boardwalk along the Atlantic.", "coord": [40.5723, -73.9787]},
+        {"name": "The Cyclone", "cat": "culture", "blurb": "1927 wooden roller coaster, a city landmark.", "coord": [40.5745, -73.9783]},
+        {"name": "Nathan's Famous", "cat": "eat", "blurb": "The original hot dog stand since 1916.", "coord": [40.5755, -73.9813]},
+        {"name": "New York Aquarium", "cat": "culture", "blurb": "Sea creatures on the boardwalk, run by the Wildlife Conservation Society.", "coord": [40.5743, -73.9750]},
+        {"name": "Brighton Beach", "cat": "eat", "blurb": "Little Odessa's restaurants and food shops under the el.", "coord": [40.5779, -73.9597]}
+      ]
+    },
+    {
+      "id": "astoria",
+      "name": "Astoria",
+      "borough": "Queens",
+      "center": [40.7644, -73.9235],
+      "blurb": "Greek tavernas, beer gardens and the country's leading museum of moving images.",
+      "tags": ["eat", "culture", "outdoors"],
+      "highlights": [
+        {"name": "Museum of the Moving Image", "cat": "culture", "blurb": "Film and television museum on the old Astoria Studios lot.", "coord": [40.7565, -73.9239]},
+        {"name": "Bohemian Hall & Beer Garden", "cat": "eat", "blurb": "The city's oldest beer garden, since 1910.", "coord": [40.7686, -73.9171]},
+        {"name": "Taverna Kyclades", "cat": "eat", "blurb": "Beloved Greek seafood on Ditmars Boulevard.", "coord": [40.7757, -73.9123]},
+        {"name": "Astoria Park", "cat": "outdoors", "blurb": "Riverside park beneath the Hell Gate and RFK bridges.", "coord": [40.7795, -73.9223]},
+        {"name": "Socrates Sculpture Park", "cat": "arts", "blurb": "Outdoor studio and sculpture park on the East River.", "coord": [40.7682, -73.9366]}
+      ]
+    },
+    {
+      "id": "lic",
+      "name": "Long Island City",
+      "borough": "Queens",
+      "center": [40.7447, -73.9485],
+      "blurb": "Glass towers and old factories along the river, with two major contemporary art institutions.",
+      "tags": ["arts", "outdoors", "architecture"],
+      "highlights": [
+        {"name": "MoMA PS1", "cat": "arts", "blurb": "Contemporary art in a former public school, sibling to MoMA.", "coord": [40.7455, -73.9476]},
+        {"name": "Gantry Plaza State Park", "cat": "outdoors", "blurb": "Waterfront park with the iconic Pepsi-Cola sign.", "coord": [40.7470, -73.9577]},
+        {"name": "Noguchi Museum", "cat": "arts", "blurb": "The sculptor's own museum and garden.", "coord": [40.7681, -73.9376]},
+        {"name": "Court Square (Citigroup) building", "cat": "architecture", "blurb": "The tallest tower on Long Island, visible for miles.", "coord": [40.7470, -73.9430]},
+        {"name": "LIC Landing", "cat": "eat", "blurb": "Waterfront cafe with Midtown views.", "coord": [40.7458, -73.9583]}
+      ]
+    },
+    {
+      "id": "flushing",
+      "name": "Flushing",
+      "borough": "Queens",
+      "center": [40.7596, -73.8303],
+      "blurb": "One of the great Chinese and Korean food capitals of America, next to the borough's biggest park.",
+      "tags": ["eat", "outdoors", "culture"],
+      "highlights": [
+        {"name": "New World Mall food court", "cat": "eat", "blurb": "Sprawling basement hall of regional Chinese stalls.", "coord": [40.7592, -73.8302]},
+        {"name": "Flushing Meadows-Corona Park", "cat": "outdoors", "blurb": "World's Fair grounds with the Unisphere and Queens Museum.", "coord": [40.7398, -73.8407]},
+        {"name": "Queens Museum", "cat": "culture", "blurb": "Home to the Panorama scale model of all five boroughs.", "coord": [40.7459, -73.8466]},
+        {"name": "Louis Armstrong House", "cat": "culture", "blurb": "The jazz legend's preserved home in nearby Corona.", "coord": [40.7544, -73.8617]},
+        {"name": "Flushing Town Hall", "cat": "arts", "blurb": "1862 Romanesque Revival hall now a performing arts center.", "coord": [40.7637, -73.8290]}
+      ]
+    },
+    {
+      "id": "jackson-heights",
+      "name": "Jackson Heights",
+      "borough": "Queens",
+      "center": [40.7556, -73.8831],
+      "blurb": "Possibly the most diverse square mile on earth — South Asian, Himalayan and Latin American all at once.",
+      "tags": ["eat", "architecture", "culture"],
+      "highlights": [
+        {"name": "Jackson Diner", "cat": "eat", "blurb": "Longtime North Indian restaurant on 74th Street.", "coord": [40.7479, -73.8918]},
+        {"name": "74th Street (Little India)", "cat": "eat", "blurb": "Sari shops, sweets and South Asian groceries.", "coord": [40.7470, -73.8915]},
+        {"name": "Roosevelt Avenue taco corridor", "cat": "eat", "blurb": "Latin American street food beneath the 7 train.", "coord": [40.7466, -73.8910]},
+        {"name": "Jackson Heights Historic District", "cat": "architecture", "blurb": "1910s garden apartments with private interior gardens.", "coord": [40.7556, -73.8855]},
+        {"name": "Himalayan Yak", "cat": "eat", "blurb": "Tibetan and Nepali cooking near the el.", "coord": [40.7464, -73.8898]}
+      ]
+    },
+    {
+      "id": "jamaica",
+      "name": "Jamaica",
+      "borough": "Queens",
+      "center": [40.7027, -73.7986],
+      "blurb": "A historic Queens hub with a Tiffany-windowed church, a performing arts center and a national wildlife refuge nearby.",
+      "tags": ["culture", "arts", "outdoors"],
+      "highlights": [
+        {"name": "Jamaica Center for Arts & Learning", "cat": "arts", "blurb": "Arts center in a landmark 1898 building.", "coord": [40.7027, -73.7975]},
+        {"name": "King Manor Museum", "cat": "culture", "blurb": "Home of founding father Rufus King in a public park.", "coord": [40.7020, -73.8060]},
+        {"name": "Grace Episcopal Church", "cat": "architecture", "blurb": "1862 Gothic Revival church with a historic graveyard.", "coord": [40.7028, -73.7990]},
+        {"name": "Jamaica Bay Wildlife Refuge", "cat": "outdoors", "blurb": "Major migratory bird sanctuary within the city limits.", "coord": [40.6186, -73.8230]},
+        {"name": "Rufus King Park", "cat": "outdoors", "blurb": "Green civic heart of downtown Jamaica.", "coord": [40.7027, -73.8056]}
+      ]
+    },
+    {
+      "id": "forest-hills",
+      "name": "Forest Hills",
+      "borough": "Queens",
+      "center": [40.7211, -73.8448],
+      "blurb": "A Tudor-style garden suburb planned a century ago, with a famous tennis-turned-concert stadium.",
+      "tags": ["architecture", "arts"],
+      "highlights": [
+        {"name": "Forest Hills Gardens", "cat": "architecture", "blurb": "Planned 1910s community of Tudor homes and a grand station square.", "coord": [40.7128, -73.8440]},
+        {"name": "Forest Hills Stadium", "cat": "arts", "blurb": "Historic tennis stadium reborn as a concert venue.", "coord": [40.7180, -73.8430]},
+        {"name": "Station Square", "cat": "architecture", "blurb": "Half-timbered plaza at the LIRR station.", "coord": [40.7211, -73.8459]},
+        {"name": "Eddie's Sweet Shop", "cat": "eat", "blurb": "Ice cream parlor with original early-1900s fixtures.", "coord": [40.7193, -73.8460]}
+      ]
+    },
+    {
+      "id": "sunnyside",
+      "name": "Sunnyside & Woodside",
+      "borough": "Queens",
+      "center": [40.7434, -73.9196],
+      "blurb": "A pioneering planned garden community and one of the best Thai and Filipino food strips in the city.",
+      "tags": ["eat", "architecture"],
+      "highlights": [
+        {"name": "Sunnyside Gardens", "cat": "architecture", "blurb": "1920s planned garden community, a national model.", "coord": [40.7445, -73.9200]},
+        {"name": "SriPraPhai", "cat": "eat", "blurb": "Landmark Thai restaurant in Woodside.", "coord": [40.7456, -73.9039]},
+        {"name": "Sunnyside Arch", "cat": "culture", "blurb": "Neon gateway over Queens Boulevard since 1979.", "coord": [40.7434, -73.9217]},
+        {"name": "Engeline's / Filipino Woodside", "cat": "eat", "blurb": "Filipino bakeries and turo-turo along Roosevelt Avenue.", "coord": [40.7456, -73.9020]}
+      ]
+    },
+    {
+      "id": "rockaway",
+      "name": "Rockaway Beach",
+      "borough": "Queens",
+      "center": [40.5836, -73.8155],
+      "blurb": "The city's surfing beach, reached by ferry or the A train, with a boardwalk taco scene.",
+      "tags": ["outdoors", "eat"],
+      "highlights": [
+        {"name": "Rockaway Beach & Boardwalk", "cat": "outdoors", "blurb": "Atlantic surf beach with designated surfing zones.", "coord": [40.5830, -73.8200]},
+        {"name": "Rockaway Beach Surf Club", "cat": "eat", "blurb": "Tacos and a backyard a block from the waves.", "coord": [40.5852, -73.8138]},
+        {"name": "Jacob Riis Park", "cat": "outdoors", "blurb": "Art Deco bathhouse and beach in the Gateway recreation area.", "coord": [40.5664, -73.8772]},
+        {"name": "Fort Tilden", "cat": "outdoors", "blurb": "Wild, undeveloped beach on a former military base.", "coord": [40.5560, -73.8870]}
+      ]
+    },
+    {
+      "id": "mott-haven",
+      "name": "Mott Haven",
+      "borough": "Bronx",
+      "center": [40.8090, -73.9229],
+      "blurb": "The South Bronx waterfront, birthplace of hip-hop culture, with cast-iron commercial rows and a growing arts scene.",
+      "tags": ["culture", "arts", "eat"],
+      "highlights": [
+        {"name": "Bronx Documentary Center", "cat": "arts", "blurb": "Photojournalism and documentary gallery and school.", "coord": [40.8110, -73.9250]},
+        {"name": "The Bronx Brewery", "cat": "eat", "blurb": "Craft brewery with a backyard on East 136th.", "coord": [40.8073, -73.9170]},
+        {"name": "Mott Haven Historic District", "cat": "architecture", "blurb": "Rows of 1860s-90s brownstones and churches.", "coord": [40.8090, -73.9215]},
+        {"name": "Charlie's Bar & Kitchen", "cat": "eat", "blurb": "Waterfront restaurant on the Harlem River.", "coord": [40.7995, -73.9270]},
+        {"name": "Randall's Island view", "cat": "outdoors", "blurb": "Bridge connection to the island's fields and waterfront.", "coord": [40.8005, -73.9215]}
+      ]
+    },
+    {
+      "id": "belmont",
+      "name": "Belmont (Arthur Avenue)",
+      "borough": "Bronx",
+      "center": [40.8543, -73.8884],
+      "blurb": "The real Little Italy of New York — a working Italian food district that has never gentrified away.",
+      "tags": ["eat", "culture"],
+      "highlights": [
+        {"name": "Arthur Avenue Retail Market", "cat": "eat", "blurb": "Indoor market of Italian vendors opened by Mayor La Guardia.", "coord": [40.8540, -73.8866]},
+        {"name": "Mike's Deli", "cat": "eat", "blurb": "Famous sandwiches and imports inside the market.", "coord": [40.8540, -73.8866]},
+        {"name": "Zero Otto Nove", "cat": "eat", "blurb": "Salerno-style pizza and pasta on Arthur Avenue.", "coord": [40.8531, -73.8876]},
+        {"name": "Enrico Fermi Cultural Center", "cat": "culture", "blurb": "Library branch and hub of the Italian American community.", "coord": [40.8556, -73.8886]},
+        {"name": "Our Lady of Mount Carmel Church", "cat": "architecture", "blurb": "Spiritual anchor of the neighborhood.", "coord": [40.8550, -73.8910]}
+      ]
+    },
+    {
+      "id": "fordham-bronx-park",
+      "name": "Bronx Park (Zoo & Garden)",
+      "borough": "Bronx",
+      "center": [40.8610, -73.8770],
+      "blurb": "Home to the country's largest metropolitan zoo and a world-class botanical garden, side by side.",
+      "tags": ["outdoors", "culture"],
+      "highlights": [
+        {"name": "Bronx Zoo", "cat": "culture", "blurb": "265-acre zoo, the largest metropolitan zoo in the U.S.", "coord": [40.8506, -73.8770]},
+        {"name": "New York Botanical Garden", "cat": "outdoors", "blurb": "250 acres with a landmark Victorian glasshouse and old-growth forest.", "coord": [40.8623, -73.8770]},
+        {"name": "Enid A. Haupt Conservatory", "cat": "architecture", "blurb": "Crystal-palace-style glasshouse of 1902.", "coord": [40.8640, -73.8790]},
+        {"name": "Bronx River Forest", "cat": "outdoors", "blurb": "The only freshwater river in the city, running through the garden.", "coord": [40.8650, -73.8740]}
+      ]
+    },
+    {
+      "id": "concourse",
+      "name": "Grand Concourse",
+      "borough": "Bronx",
+      "center": [40.8270, -73.9210],
+      "blurb": "The Bronx's grand boulevard, lined with Art Deco apartment houses, beside Yankee Stadium.",
+      "tags": ["architecture", "culture"],
+      "highlights": [
+        {"name": "Yankee Stadium", "cat": "culture", "blurb": "Home of the 27-time champion New York Yankees.", "coord": [40.8296, -73.9262]},
+        {"name": "Bronx Museum of the Arts", "cat": "arts", "blurb": "Contemporary art museum on the Concourse, free to enter.", "coord": [40.8307, -73.9221]},
+        {"name": "Grand Concourse Art Deco district", "cat": "architecture", "blurb": "One of the great concentrations of Deco apartment houses.", "coord": [40.8350, -73.9170]},
+        {"name": "Andrew Freedman Home", "cat": "architecture", "blurb": "Italian Renaissance palazzo built for the formerly wealthy.", "coord": [40.8377, -73.9148]},
+        {"name": "Joyce Kilmer Park", "cat": "outdoors", "blurb": "Concourse green with the Heinrich Heine Lorelei fountain.", "coord": [40.8327, -73.9252]}
+      ]
+    },
+    {
+      "id": "riverdale",
+      "name": "Riverdale",
+      "borough": "Bronx",
+      "center": [40.8900, -73.9120],
+      "blurb": "A green, hilly enclave above the Hudson with grand estates turned into public gardens and art centers.",
+      "tags": ["outdoors", "culture", "arts"],
+      "highlights": [
+        {"name": "Wave Hill", "cat": "outdoors", "blurb": "Public garden and cultural center on a Hudson palisade estate.", "coord": [40.8976, -73.9116]},
+        {"name": "Derfner Judaica Museum", "cat": "culture", "blurb": "Art and Judaica collection at the Hebrew Home.", "coord": [40.9020, -73.9080]},
+        {"name": "Van Cortlandt Park", "cat": "outdoors", "blurb": "City's third-largest park, with a 1748 stone manor house.", "coord": [40.8973, -73.8857]},
+        {"name": "Van Cortlandt House Museum", "cat": "architecture", "blurb": "The oldest building in the Bronx, a Georgian fieldstone manor.", "coord": [40.8896, -73.8856]}
+      ]
+    },
+    {
+      "id": "city-island",
+      "name": "City Island",
+      "borough": "Bronx",
+      "center": [40.8466, -73.7873],
+      "blurb": "A New England-style fishing village on a mile-long island, all seafood shacks and boatyards.",
+      "tags": ["eat", "outdoors"],
+      "highlights": [
+        {"name": "City Island Avenue", "cat": "eat", "blurb": "The single main street, lined with seafood restaurants.", "coord": [40.8450, -73.7866]},
+        {"name": "City Island Nautical Museum", "cat": "culture", "blurb": "Local history in a former schoolhouse.", "coord": [40.8466, -73.7866]},
+        {"name": "Johnny's Reef Restaurant", "cat": "eat", "blurb": "Fried seafood at the island's southern tip.", "coord": [40.8410, -73.7860]},
+        {"name": "Orchard Beach", "cat": "outdoors", "blurb": "The Bronx Riviera, a crescent beach on Pelham Bay.", "coord": [40.8665, -73.7944]},
+        {"name": "Pelham Bay Park", "cat": "outdoors", "blurb": "The city's largest park, three times the size of Central Park.", "coord": [40.8700, -73.8050]}
+      ]
+    },
+    {
+      "id": "st-george",
+      "name": "St. George",
+      "borough": "Staten Island",
+      "center": [40.6437, -74.0759],
+      "blurb": "The ferry gateway to Staten Island, with harbor views, a ballpark and a beloved free boat ride.",
+      "tags": ["outdoors", "culture", "architecture"],
+      "highlights": [
+        {"name": "Staten Island Ferry", "cat": "outdoors", "blurb": "Free 25-minute ride past the Statue of Liberty.", "coord": [40.6437, -74.0719]},
+        {"name": "St. George Theatre", "cat": "arts", "blurb": "Restored 1929 Spanish Baroque movie palace.", "coord": [40.6407, -74.0786]},
+        {"name": "Staten Island Museum", "cat": "culture", "blurb": "Natural science and history at Snug Harbor and St. George.", "coord": [40.6430, -74.0770]},
+        {"name": "Postcards 9/11 Memorial", "cat": "architecture", "blurb": "Twin sail-like wings framing the Manhattan skyline.", "coord": [40.6452, -74.0726]},
+        {"name": "Richmond County Bank Ballpark", "cat": "outdoors", "blurb": "Waterfront ballpark with skyline outfield views.", "coord": [40.6459, -74.0766]}
+      ]
+    },
+    {
+      "id": "snug-harbor",
+      "name": "Snug Harbor",
+      "borough": "Staten Island",
+      "center": [40.6437, -74.1020],
+      "blurb": "A campus of Greek Revival temples set in 83 acres of botanical gardens, once a home for aged sailors.",
+      "tags": ["culture", "outdoors", "architecture"],
+      "highlights": [
+        {"name": "Snug Harbor Cultural Center", "cat": "culture", "blurb": "Historic sailors' home turned arts and garden campus.", "coord": [40.6437, -74.1020]},
+        {"name": "New York Chinese Scholar's Garden", "cat": "outdoors", "blurb": "Authentic classical Chinese garden built by Suzhou artisans.", "coord": [40.6440, -74.1030]},
+        {"name": "Staten Island Botanical Garden", "cat": "outdoors", "blurb": "Rose, vegetable and butterfly gardens across the grounds.", "coord": [40.6445, -74.1025]},
+        {"name": "Staten Island Children's Museum", "cat": "culture", "blurb": "Hands-on museum on the Snug Harbor campus.", "coord": [40.6432, -74.1010]},
+        {"name": "Greek Revival temple row", "cat": "architecture", "blurb": "Five connected 1830s-80s temple-front buildings.", "coord": [40.6438, -74.1018]}
+      ]
+    },
+    {
+      "id": "stapleton-rosebank",
+      "name": "Stapleton & Rosebank",
+      "borough": "Staten Island",
+      "center": [40.6280, -74.0760],
+      "blurb": "Historic waterfront villages with a Garibaldi shrine, a Tibetan museum on a hill and a working brewery.",
+      "tags": ["culture", "eat"],
+      "highlights": [
+        {"name": "Jacques Marchais Museum of Tibetan Art", "cat": "culture", "blurb": "Himalayan temple and garden on a Lighthouse Hill slope.", "coord": [40.5760, -74.1100]},
+        {"name": "Garibaldi-Meucci Museum", "cat": "culture", "blurb": "Home where the Italian patriot and telephone pioneer lived.", "coord": [40.6155, -74.0690]},
+        {"name": "Flagship Brewing Company", "cat": "eat", "blurb": "Staten Island's craft brewery and taproom.", "coord": [40.6262, -74.0760]},
+        {"name": "Alice Austen House", "cat": "culture", "blurb": "Waterfront cottage of the pioneering photographer.", "coord": [40.6155, -74.0625]},
+        {"name": "Tappen Park", "cat": "outdoors", "blurb": "Village green around an 1889 former village hall.", "coord": [40.6270, -74.0760]}
+      ]
+    },
+    {
+      "id": "tottenville",
+      "name": "Tottenville & South Shore",
+      "borough": "Staten Island",
+      "center": [40.5083, -74.2460],
+      "blurb": "The southernmost point in New York State — a quiet shore town with a colonial conference house and wide beaches.",
+      "tags": ["culture", "outdoors"],
+      "highlights": [
+        {"name": "Conference House", "cat": "culture", "blurb": "1680 manor where a failed 1776 peace talk was held.", "coord": [40.4990, -74.2530]},
+        {"name": "Conference House Park", "cat": "outdoors", "blurb": "Shoreline park at the state's southernmost tip.", "coord": [40.5000, -74.2510]},
+        {"name": "Historic Richmond Town", "cat": "culture", "blurb": "Restored colonial village and museum nearby in Richmondtown.", "coord": [40.5700, -74.1460]},
+        {"name": "Mount Loretto Unique Area", "cat": "outdoors", "blurb": "Bluffs, beach and grasslands on a former mission site.", "coord": [40.5050, -74.2280]}
+      ]
+    }
+  ]
+}
