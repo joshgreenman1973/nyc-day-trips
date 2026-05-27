@@ -13,21 +13,21 @@ server, no login and no tracking.
 
 ## The neighborhood set
 
-The dataset covers **40 neighborhoods** chosen for broad geographic spread across
+The dataset covers **77 neighborhoods** chosen for broad geographic spread across
 all five boroughs:
 
 | Borough | Neighborhoods |
 | --- | --- |
-| Manhattan | 11 |
-| Brooklyn | 11 |
-| Queens | 8 |
-| Bronx | 6 |
-| Staten Island | 4 |
+| Manhattan | 21 |
+| Brooklyn | 21 |
+| Queens | 16 |
+| Bronx | 11 |
+| Staten Island | 8 |
 
 The split roughly tracks where the city's cultural and dining density actually
 sits while making sure every borough — including Staten Island and the Bronx,
 which are often left off tourist maps — is meaningfully represented. Each
-neighborhood carries four to six highlights, for **199 places in total**.
+neighborhood carries four to six highlights, for **375 places in total**.
 
 ## The five categories
 
@@ -58,6 +58,11 @@ listings and reference sources, including:
   tourism material, and well-documented cultural geography such as the Bronx as
   the birthplace of hip-hop or Jackson Heights as one of the most diverse places
   in the country)
+- **[The Neighborhoods Project](https://theneighborhoods.substack.com/) by Rob
+  Stephenson** — a photographer's ongoing project to document every New York City
+  neighborhood. It informed both the breadth of our coverage (a reminder of how
+  many distinct neighborhoods the city holds beyond the obvious ones) and our
+  sense of each place's character. With thanks and credit to Rob Stephenson.
 
 The aim is a durable mix of the iconic and the genuinely local in each
 neighborhood, not a ranked "best of" list.
@@ -81,9 +86,9 @@ neighborhood, not a ranked "best of" list.
 - **Coordinates are approximate.** Each pin is placed within the venue's block or
   building, accurate enough to find the neighborhood and the general spot, but not
   surveyed. Treat them as a guide, not a GPS fix.
-- **This is a curated sample, not a directory.** Forty neighborhoods is a strong
-  spread but far from all ~300 named neighborhoods in the city, and four to six
-  highlights cannot capture everything in a place.
+- **This is a curated sample, not a directory.** Seventy-seven neighborhoods is a
+  broad spread but still short of all ~300 named neighborhoods in the city, and
+  four to six highlights cannot capture everything in a place.
 - **Hours, prices and open/closed status are not tracked.** Always check before
   you go — beloved places do close (the Rubin Museum's gallery, for instance,
   closed in 2024 and now tours its collection).

@@ -12,10 +12,17 @@ no build step and no server. All content lives in one curated data file.
 ## Structure
 
 - `docs/index.html` — the whole app (scoped under `.dt-root`)
-- `docs/data/neighborhoods.json` — the curated dataset (40 neighborhoods, 199 places)
+- `docs/data/neighborhoods.json` — the curated dataset (77 neighborhoods, 375 places)
 - `docs/METHODOLOGY.md` — sources, how the planner works and honest limitations
 
 GitHub Pages serves from `/docs`.
+
+## Credit
+
+Neighborhood selection and character draw, among other sources, on
+[The Neighborhoods Project](https://theneighborhoods.substack.com/) by
+photographer Rob Stephenson, a project documenting every New York City
+neighborhood. Full sources are in `docs/METHODOLOGY.md`.
 
 ## Running locally
 
@@ -36,4 +43,4 @@ No rebuild needed — reload the page.
 
 ## Coverage
 
-Manhattan 11 &middot; Brooklyn 11 &middot; Queens 8 &middot; Bronx 6 &middot; Staten Island 4
+Manhattan 21 &middot; Brooklyn 21 &middot; Queens 16 &middot; Bronx 11 &middot; Staten Island 8
