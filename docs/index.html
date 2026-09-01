@@ -336,7 +336,7 @@
 
   function initMap(){
     map = L.map("dt-map", { scrollWheelZoom: true, zoomControl: true }).setView([40.7128, -73.96], 11);
-    L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png", {
+    L.tileLayer("https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png?key=cb1_2r82_1_ae4e70b6166057bc41b89638", {
       attribution: '&copy; OpenStreetMap contributors &copy; CARTO', subdomains: "abcd", maxZoom: 19
     }).addTo(map);
     markerLayer = L.layerGroup().addTo(map);
