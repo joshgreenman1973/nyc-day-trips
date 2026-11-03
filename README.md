@@ -13,7 +13,7 @@ no build step and no server. All content lives in one curated data file.
 
 - `docs/index.html` — the whole app (scoped under `.dt-root`)
 - `docs/data/neighborhoods.json` — the curated dataset (77 neighborhoods, 375 places)
-- `docs/METHODOLOGY.md` — sources, how the planner works and honest limitations
+- `docs/METHODOLOGY.md` — sources, how the planner works and limitations
 
 GitHub Pages serves from `/docs`.
 

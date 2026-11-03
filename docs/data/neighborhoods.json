@@ -55,7 +55,7 @@
         {"name": "Veselka", "cat": "eat", "blurb": "24-hour Ukrainian diner — pierogi and borscht since 1954.", "coord": [40.7290, -73.9866]},
         {"name": "Public Theater", "cat": "arts", "blurb": "Landmark playhouse where A Chorus Line and Hamilton began.", "coord": [40.7287, -73.9914]},
         {"name": "St. Marks Church-in-the-Bowery", "cat": "architecture", "blurb": "1799 fieldstone church, the city's second-oldest.", "coord": [40.7290, -73.9869]},
-        {"name": "Tompkins Square Park", "cat": "outdoors", "blurb": "Leafy 10-acre square with a storied protest history.", "coord": [40.7265, -73.9815]},
+        {"name": "Tompkins Square Park", "cat": "outdoors", "blurb": "Leafy 10-acre square with a long protest history.", "coord": [40.7265, -73.9815]},
         {"name": "6th & B Garden", "cat": "outdoors", "blurb": "One of the largest of the East Village community gardens.", "coord": [40.7242, -73.9815]}
       ]
     },
@@ -116,7 +116,7 @@
       "highlights": [
         {"name": "American Museum of Natural History", "cat": "culture", "blurb": "Dinosaurs, the blue whale and the Gilder science center.", "coord": [40.7813, -73.9740]},
         {"name": "Lincoln Center", "cat": "arts", "blurb": "Campus of the opera, ballet and philharmonic.", "coord": [40.7725, -73.9835]},
-        {"name": "Zabar's", "cat": "eat", "blurb": "Beloved appetizing and housewares emporium since 1934.", "coord": [40.7889, -73.9787]},
+        {"name": "Zabar's", "cat": "eat", "blurb": "Appetizing and housewares emporium since 1934.", "coord": [40.7889, -73.9787]},
         {"name": "The Dakota", "cat": "architecture", "blurb": "1884 gabled apartment landmark facing Central Park.", "coord": [40.7765, -73.9763]},
         {"name": "Riverside Park", "cat": "outdoors", "blurb": "Olmsted-designed ribbon of green along the Hudson.", "coord": [40.7969, -73.9722]}
       ]
@@ -205,7 +205,7 @@
       "blurb": "Brooklyn's Polish heart, with a working waterfront and a state park on a former oil-spill site.",
       "tags": ["eat", "outdoors"],
       "highlights": [
-        {"name": "Peter Pan Donut & Pastry", "cat": "eat", "blurb": "Beloved old-school donut counter on Manhattan Avenue.", "coord": [40.7268, -73.9510]},
+        {"name": "Peter Pan Donut & Pastry", "cat": "eat", "blurb": "Old-school donut counter on Manhattan Avenue.", "coord": [40.7268, -73.9510]},
         {"name": "WNYC Transmitter Park", "cat": "outdoors", "blurb": "Pier and lawn with open East River views.", "coord": [40.7298, -73.9595]},
         {"name": "St. Anthony of Padua Church", "cat": "architecture", "blurb": "Towering 1870s Gothic landmark over Manhattan Avenue.", "coord": [40.7253, -73.9519]},
         {"name": "Brooklyn Barge", "cat": "eat", "blurb": "Floating bar and dock on the East River.", "coord": [40.7332, -73.9588]},
@@ -299,7 +299,7 @@
         {"name": "Steve's Authentic Key Lime Pies", "cat": "eat", "blurb": "Waterside shack making the city's signature pie.", "coord": [40.6757, -74.0163]},
         {"name": "Red Hook Lobster Pound", "cat": "eat", "blurb": "Maine-style lobster rolls on Van Brunt Street.", "coord": [40.6770, -74.0117]},
         {"name": "Pioneer Works", "cat": "arts", "blurb": "Cavernous arts and science center in a former ironworks.", "coord": [40.6759, -74.0119]},
-        {"name": "Red Hook ballfields food vendors", "cat": "eat", "blurb": "Legendary Latin American street food in summer.", "coord": [40.6735, -74.0090]}
+        {"name": "Red Hook ballfields food vendors", "cat": "eat", "blurb": "Latin American street food in summer.", "coord": [40.6735, -74.0090]}
       ]
     },
     {
@@ -357,7 +357,7 @@
       "highlights": [
         {"name": "Museum of the Moving Image", "cat": "culture", "blurb": "Film and television museum on the old Astoria Studios lot.", "coord": [40.7565, -73.9239]},
         {"name": "Bohemian Hall & Beer Garden", "cat": "eat", "blurb": "The city's oldest beer garden, since 1910.", "coord": [40.7686, -73.9171]},
-        {"name": "Taverna Kyclades", "cat": "eat", "blurb": "Beloved Greek seafood on Ditmars Boulevard.", "coord": [40.7757, -73.9123]},
+        {"name": "Taverna Kyclades", "cat": "eat", "blurb": "Greek seafood on Ditmars Boulevard.", "coord": [40.7757, -73.9123]},
         {"name": "Astoria Park", "cat": "outdoors", "blurb": "Riverside park beneath the Hell Gate and RFK bridges.", "coord": [40.7795, -73.9223]},
         {"name": "Socrates Sculpture Park", "cat": "arts", "blurb": "Outdoor studio and sculpture park on the East River.", "coord": [40.7682, -73.9366]}
       ]
@@ -371,7 +371,7 @@
       "tags": ["arts", "outdoors", "architecture"],
       "highlights": [
         {"name": "MoMA PS1", "cat": "arts", "blurb": "Contemporary art in a former public school, sibling to MoMA.", "coord": [40.7455, -73.9476]},
-        {"name": "Gantry Plaza State Park", "cat": "outdoors", "blurb": "Waterfront park with the iconic Pepsi-Cola sign.", "coord": [40.7470, -73.9577]},
+        {"name": "Gantry Plaza State Park", "cat": "outdoors", "blurb": "Waterfront park with the Pepsi-Cola sign.", "coord": [40.7470, -73.9577]},
         {"name": "Noguchi Museum", "cat": "arts", "blurb": "The sculptor's own museum and garden.", "coord": [40.7681, -73.9376]},
         {"name": "Court Square (Citigroup) building", "cat": "architecture", "blurb": "The tallest tower on Long Island, visible for miles.", "coord": [40.7470, -73.9430]},
         {"name": "LIC Landing", "cat": "eat", "blurb": "Waterfront cafe with Midtown views.", "coord": [40.7458, -73.9583]}
@@ -499,7 +499,7 @@
       "name": "Bronx Park (Zoo & Garden)",
       "borough": "Bronx",
       "center": [40.8610, -73.8770],
-      "blurb": "Home to the country's largest metropolitan zoo and a world-class botanical garden, side by side.",
+      "blurb": "Home to the country's largest metropolitan zoo and the New York Botanical Garden, side by side.",
       "tags": ["outdoors", "culture"],
       "highlights": [
         {"name": "Bronx Zoo", "cat": "culture", "blurb": "265-acre zoo, the largest metropolitan zoo in the U.S.", "coord": [40.8506, -73.8770]},
@@ -557,7 +557,7 @@
       "name": "St. George",
       "borough": "Staten Island",
       "center": [40.6437, -74.0759],
-      "blurb": "The ferry gateway to Staten Island, with harbor views, a ballpark and a beloved free boat ride.",
+      "blurb": "The ferry gateway to Staten Island, with harbor views, a ballpark and a free boat ride.",
       "tags": ["outdoors", "culture", "architecture"],
       "highlights": [
         {"name": "Staten Island Ferry", "cat": "outdoors", "blurb": "Free 25-minute ride past the Statue of Liberty.", "coord": [40.6437, -74.0719]},
@@ -771,7 +771,7 @@
       "highlights": [
         {"name": "Court and Smith Streets", "cat": "eat", "blurb": "Twin restaurant rows, from old-school red sauce to new bistros.", "coord": [40.6850, -73.9950]},
         {"name": "Carroll Gardens front gardens", "cat": "architecture", "blurb": "Brownstones set behind unusually deep planted yards.", "coord": [40.6800, -73.9990]},
-        {"name": "Sahadi's", "cat": "eat", "blurb": "Beloved Middle Eastern grocer on Atlantic Avenue since 1948.", "coord": [40.6880, -73.9960]},
+        {"name": "Sahadi's", "cat": "eat", "blurb": "Middle Eastern grocer on Atlantic Avenue since 1948.", "coord": [40.6880, -73.9960]},
         {"name": "Cobble Hill Park", "cat": "outdoors", "blurb": "A small, much-loved neighborhood green.", "coord": [40.6868, -73.9960]},
         {"name": "Books Are Magic", "cat": "culture", "blurb": "The neighborhood's mural-fronted independent bookstore.", "coord": [40.6840, -73.9985]}
       ]
@@ -1137,7 +1137,7 @@
       "tags": ["eat", "architecture", "outdoors"],
       "highlights": [
         {"name": "Port Richmond Avenue (Little Mexico)", "cat": "eat", "blurb": "Taquerias and Mexican groceries along the avenue.", "coord": [40.6350, -74.1300]},
-        {"name": "Denino's Pizzeria", "cat": "eat", "blurb": "A beloved thin-crust pizzeria since 1937.", "coord": [40.6330, -74.1260]},
+        {"name": "Denino's Pizzeria", "cat": "eat", "blurb": "A thin-crust pizzeria since 1937.", "coord": [40.6330, -74.1260]},
         {"name": "Reformed Church on Staten Island", "cat": "architecture", "blurb": "A congregation dating to 1665 with a historic graveyard.", "coord": [40.6360, -74.1290]},
         {"name": "Ralph's Famous Italian Ices", "cat": "eat", "blurb": "The original location of the Staten Island ices chain.", "coord": [40.6320, -74.1250]},
         {"name": "Faber Park", "cat": "outdoors", "blurb": "A waterfront park and pool on the Kill Van Kull.", "coord": [40.6390, -74.1430]}

@@ -24,9 +24,9 @@ all five boroughs:
 | Bronx | 11 |
 | Staten Island | 8 |
 
-The split roughly tracks where the city's cultural and dining density actually
+The split roughly tracks where the city's cultural and dining density
 sits while making sure every borough — including Staten Island and the Bronx,
-which are often left off tourist maps — is meaningfully represented. Each
+which are often left off tourist maps — is represented. Each
 neighborhood carries four to six highlights, for **375 places in total**.
 
 ## The five categories
@@ -64,8 +64,8 @@ listings and reference sources, including:
   many distinct neighborhoods the city holds beyond the obvious ones) and our
   sense of each place's character. With thanks and credit to Rob Stephenson.
 
-The aim is a durable mix of the iconic and the genuinely local in each
-neighborhood, not a ranked "best of" list.
+The aim is a durable mix of famous places and local ones in each
+neighborhood. The picks are not ranked.
 
 ## How the planner works
 
@@ -81,7 +81,7 @@ neighborhood, not a ranked "best of" list.
 - **Mood filters** narrow both which neighborhoods can be suggested and which
   stops fill each itinerary.
 
-## Honest limitations
+## Limitations
 
 - **Coordinates are approximate.** Each pin is placed within the venue's block or
   building, accurate enough to find the neighborhood and the general spot, but not
